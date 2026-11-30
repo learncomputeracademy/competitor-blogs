@@ -33,6 +33,16 @@
       "siteUrl": "https://www.w3webschool.com/blog",
       "articles": [
         {
+          "id": "https://www.w3webschool.com/blog/?p=48742",
+          "author": "W3 WEB SCHOOL",
+          "description": "Hostinger’s decision to discontinue its cPanel reseller hosting service means that many web designers, freelancers, and hosting businesses need another place for their customers’ sites to live. The May announcement gave time for users to migrate. From October 2026, existing plans were no longer available for renewal. And from October 2027, all remaining services will ... Read more\nThe post Hostinger is retiring its cPanel reseller hosting – what are the best alternatives? appeared first on W3webschool Blog.",
+          "link": "https://www.w3webschool.com/blog/hostinger-is-retiring-its-cpanel-reseller-hosting/",
+          "publishedOn": "2026-11-30T05:16:09.000Z",
+          "wordCount": 5375,
+          "title": "Hostinger is retiring its cPanel reseller hosting – what are the best alternatives?",
+          "imageUrl": "https://www.w3webschool.com/blog/wp-content/uploads/2026/11/Guest-Blog.png"
+        },
+        {
           "id": "https://www.w3webschool.com/blog/?p=48529",
           "author": "Poulami Dalal",
           "description": "How to Create a Website Wireframe: Step-by-Step Guide With Examples Written by Poulami Dalal Reviewed by Bholanath Hore, UI UX Design Trainer Updated 27 November 2026  |  12 min read At a Glance: A website wireframe is a simple black-and-white layout of a web page showing where the header, content, images and buttons go, without ... Read more\nThe post How to Create a Website Wireframe: Step-by-Step Guide (2026) appeared first on W3webschool Blog.",
@@ -141,16 +151,6 @@
           "wordCount": 8255,
           "title": "UI UX Design Roadmap for Beginners: Complete 2026 Guide",
           "imageUrl": "https://www.w3webschool.com/blog/wp-content/uploads/2026/08/UI-UX-Design-Roadmap-for-Beginners.png"
-        },
-        {
-          "id": "https://www.w3webschool.com/blog/?p=40113",
-          "author": "Poulami Dalal",
-          "description": "Digital Marketing Interview Questions and Answers (2026): 50+ Questions for Freshers Reviewed by Poulami Dalal, Digital Marketing Trainer at W3 Web School · Last updated 20 November 2026 · Reading time: about 20 minutes · For freshers & job seekers Getting shortlisted for a digital marketing interview is only the first step. The real challenge ... Read more\nThe post Digital Marketing Interview Questions for 2026 appeared first on W3webschool Blog.",
-          "link": "https://www.w3webschool.com/blog/digital-marketing-interview-questions/",
-          "publishedOn": "2026-11-20T06:53:44.000Z",
-          "wordCount": 11872,
-          "title": "Digital Marketing Interview Questions for 2026",
-          "imageUrl": "https://www.w3webschool.com/blog/wp-content/uploads/2026/08/Digital-Marketing-Interview-Questions-and-Answers.png"
         }
       ]
     },
@@ -268,16 +268,6 @@
           "wordCount": 3051,
           "title": "Can AI Replace Graphic Designers? Why a Graphic Design Certificate Course Matters",
           "imageUrl": "https://www.moople.in/blog/wp-content/uploads/2026/11/f9e5d2e6-3dff-4c59-bb71-4b67b308399c.png"
-        },
-        {
-          "id": "https://www.moople.in/blog/?p=18083",
-          "author": "Farhat Jabeen",
-          "description": "The average BCA course fees in Kolkata work out to roughly ₹1 lakh to ₹5 lakh for the full degree. Most private colleges sit between ₹1.2 lakh and ₹3.5 lakh, government-aided colleges cost far less, and premium private universities cost more. These figures come from 2026 listings on public college portals and Moople’s own course […]\nThe post What Is the Average BCA Course Fees in Kolkata? appeared first on Moople-Institute of Animation  Design.",
-          "link": "https://www.moople.in/blog/average-bca-course-fees-in-kolkata/",
-          "publishedOn": "2026-10-31T07:13:59.000Z",
-          "wordCount": 2850,
-          "title": "What Is the Average BCA Course Fees in Kolkata?",
-          "imageUrl": "https://www.moople.in/blog/wp-content/uploads/2026/10/Untitled-Design-2026-10-31T123058.661-1024x539.png"
         }
       ]
     },
@@ -452,7 +442,7 @@
           "description": "Small business SEO made simple: learn 7 practical steps to get found on Google, attract the right customers, and grow your brand in 2026, even on a small budget.",
           "link": "https://www.blog.creativeitinstitute.com/seo-for-small-business-5",
           "publishedOn": "2026-11-24T10:14:00.000Z",
-          "wordCount": 4456,
+          "wordCount": 4468,
           "title": "7 Ways to Grow Your Brand in 2026",
           "imageUrl": "https://www.blog.creativeitinstitute.com/images/cms/blog/blog_6b0563f112fe9.webp"
         },
