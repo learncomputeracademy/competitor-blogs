@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-05T06:14:01.808Z</id>
+    <id>urn:2026-12-06T05:58:59.717Z</id>
     <title>Blogs</title>
-    <updated>2026-12-05T06:14:01.808Z</updated>
+    <updated>2026-12-06T05:58:59.717Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
     <entry>
@@ -621,28 +621,6 @@ The post AI in Data Analytics: 10 Skills Every Future Data Analyst Should Learn 
 The post MLOps Engineer Roadmap: What to Learn, in Order first appeared on Webskitters Academy.]]></summary>
         <author>
             <name>Ayan Sarkar</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Generate Leads With Meta Ads: Step-by-Step]]></title>
-        <id>https://99eedu.com/?p=5944</id>
-        <link href="https://99eedu.com/how-to-generate-leads-with-meta-ads-step-by-step/"/>
-        <updated>2026-11-06T13:19:54.000Z</updated>
-        <summary type="html"><![CDATA[Most freshers run Facebook lead generation ads the same way: boost a post, spend a ₹2,000 Daily budget, get three likes and zero leads. That pattern is painfully common. The fix isn’t a bigger budget. It’s a proper setup: one clear offer, the right campaign objective, a short form and a fast reply. 99Eedu Institute […]
-The post How to Generate Leads With Meta Ads: Step-by-Step appeared first on 99EEDU.]]></summary>
-        <author>
-            <name>Yeash</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Is a BCA Degree Course Worth It in the AI Era?]]></title>
-        <id>https://www.moople.in/blog/?p=18118</id>
-        <link href="https://www.moople.in/blog/is-a-bca-degree-course-worth-it-in-the-ai-era/"/>
-        <updated>2026-11-06T10:47:57.000Z</updated>
-        <summary type="html"><![CDATA[yes, a BCA degree course is still worth it, provided you treat it as a foundation rather than a finish line. AI tools can now draft boilerplate code in seconds, which has made a passive, notes-and-exams BCA less valuable. But someone still has to design the system, check the output, secure the data and explain […]
-The post Is a BCA Degree Course Worth It in the AI Era? appeared first on Moople-Institute of Animation  Design.]]></summary>
-        <author>
-            <name>Farhat Jabeen</name>
         </author>
     </entry>
 </feed>
