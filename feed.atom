@@ -1,10 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-08T09:57:39.948Z</id>
+    <id>urn:2026-12-09T09:53:33.966Z</id>
     <title>Blogs</title>
-    <updated>2026-12-08T09:57:39.948Z</updated>
+    <updated>2026-12-09T09:53:33.966Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[6 Months to Job-Ready: Is a Short-Term Data Analytics Course Enough?]]></title>
+        <id>https://www.karmickinstitute.com/?post_type=resources&amp;p=8601</id>
+        <link href="https://www.karmickinstitute.com/resources/is-a-short-term-data-analytics-course-enough-to-get-a-job/"/>
+        <updated>2026-12-08T13:44:23.000Z</updated>
+        <summary type="html"><![CDATA[You started learning Excel. Then someone told you SQL is a must. Then someone said Python is also important. Then your friend added, ‘Without Power BI, how will you present data?. Now you are confused about where to even start and wondering if a short-term data analytics course can help you, or if it’s actually […]
+The post 6 Months to Job-Ready: Is a Short-Term Data Analytics Course Enough? appeared first on Karmick Institute.]]></summary>
+        <author>
+            <name>Tanmay Das</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Animation and Multimedia Courses: From Beginner to Professional]]></title>
         <id>https://www.moople.in/blog/?p=18600</id>
