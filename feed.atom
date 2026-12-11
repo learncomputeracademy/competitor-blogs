@@ -1,10 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-10T13:11:26.478Z</id>
+    <id>urn:2026-12-11T13:50:43.818Z</id>
     <title>Blogs</title>
-    <updated>2026-12-10T13:11:26.478Z</updated>
+    <updated>2026-12-11T13:50:43.818Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Learn Digital Marketing While Working: A 6-Month Plan]]></title>
+        <id>https://www.w3webschool.com/blog/?p=49166</id>
+        <link href="https://www.w3webschool.com/blog/learn-digital-marketing-while-working/"/>
+        <updated>2026-12-11T08:31:57.000Z</updated>
+        <summary type="html"><![CDATA[Blog Digital Marketing Learn digital marketing while working How to Learn Digital Marketing While Working a Full-Time Job Written byPoulami DalalReviewed byAnkit Singh8 min…
+The post Learn Digital Marketing While Working: A 6-Month Plan appeared first on W3webschool Blog.]]></summary>
+        <author>
+            <name>Poulami Dalal</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Does an App Search Give You a Product You Can Identify?]]></title>
+        <id>https://www.acesoftech.com/does-an-app-search-give-you-a-product-you-can-identify/</id>
+        <link href="https://www.acesoftech.com/does-an-app-search-give-you-a-product-you-can-identify/"/>
+        <updated>2026-12-11T06:01:03.000Z</updated>
+        <summary type="html"><![CDATA[Does an App Search Give You a Product You Can Identify? An app search begins with a name, often an abbreviated one that could return articles, old marketplace images and current product results. Someone typing sun vegas app may be trying to establish the basic identity of a phone product, and the linked source serves… Continue reading Does an App Search Give You a Product You Can Identify?]]></summary>
+        <author>
+            <name>admin</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Agentic AI Jobs for Freshers in India: Roles, Skills, & Pay]]></title>
         <id>https://www.webskittersacademy.in/?p=22096</id>
@@ -320,17 +341,6 @@ The post How to Create a Website Wireframe: Step-by-Step Guide (2026) appeared f
         <updated>2026-11-27T07:48:16.000Z</updated>
         <summary type="html"><![CDATA[Figma Tutorial for Beginners: Complete Step-by-Step Guide Written by Poulami Dalal Reviewed by Bholanath Hore, UI UX Design Trainer Updated 27 November 2026  | …
 The post Figma Tutorial For Beginners: Step-by-Step Guide (2026) appeared first on W3webschool Blog.]]></summary>
-        <author>
-            <name>Poulami Dalal</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Is a Digital Marketing Certificate Enough to Get a Job in 2026?]]></title>
-        <id>https://www.w3webschool.com/blog/?p=48362</id>
-        <link href="https://www.w3webschool.com/blog/is-a-digital-marketing-certificate-enough-to-get-a-job/"/>
-        <updated>2026-11-26T12:50:17.000Z</updated>
-        <summary type="html"><![CDATA[Is a Digital Marketing Certificate Enough to Get a Job? Written by Poulami Dalal Reviewed by Shaheel Khan, Digital Marketing Lead Updated 26 November…
-The post Is a Digital Marketing Certificate Enough to Get a Job in 2026? appeared first on W3webschool Blog.]]></summary>
         <author>
             <name>Poulami Dalal</name>
         </author>
@@ -731,28 +741,6 @@ The post Top Trending IT Courses: Which Ones Will Stay in Demand Till 2030? appe
 The post Animation Bachelor Degree: From Digital Storytelling to VFX Production appeared first on Moople-Institute of Animation  Design.]]></summary>
         <author>
             <name>Farhat Jabeen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Can AI Replace Graphic Designers in 2027? The Honest Answer]]></title>
-        <id>https://99eedu.com/?p=5960</id>
-        <link href="https://99eedu.com/can-ai-replace-graphic-designers-in-2027-the-honest-answer/"/>
-        <updated>2026-11-11T13:58:04.000Z</updated>
-        <summary type="html"><![CDATA[If you are a student or fresher, you have probably wondered: can AI replace graphic designers in 2027? No, but it is changing what a designer’s job looks like. AI can make a poster, a logo idea, or a full layout in minutes, and that can feel scary when you are still learning. But a […]
-The post Can AI Replace Graphic Designers in 2027? The Honest Answer appeared first on 99EEDU.]]></summary>
-        <author>
-            <name>Yeash</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI in Data Analytics: 10 Skills Every Future Data Analyst Should Learn]]></title>
-        <id>https://www.karmickinstitute.com/?post_type=resources&amp;p=8522</id>
-        <link href="https://www.karmickinstitute.com/resources/ai-in-data-analytics-10-skills-every-future-data-analyst-should-learn/"/>
-        <updated>2026-11-11T05:43:29.000Z</updated>
-        <summary type="html"><![CDATA[Remember when “data analyst” just meant someone who was good with Excel?  Honestly, those days are long gone. Now, AI can pull the report, tidy the messy spreadsheet, and spot the trend before you’ve even opened your laptop. So the real question that fresh graduates and career-switchers are asking right now isn’t “should I become […]
-The post AI in Data Analytics: 10 Skills Every Future Data Analyst Should Learn appeared first on Karmick Institute.]]></summary>
-        <author>
-            <name>Tanmay Das</name>
         </author>
     </entry>
 </feed>
