@@ -1,10 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-14T12:38:20.683Z</id>
+    <id>urn:2026-12-15T18:30:00.615Z</id>
     <title>Blogs</title>
-    <updated>2026-12-14T12:38:20.683Z</updated>
+    <updated>2026-12-15T18:30:00.615Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Digital Marketing Projects for Beginners: 12 Ideas You Can Start Today]]></title>
+        <id>https://www.w3webschool.com/blog/?p=49273</id>
+        <link href="https://www.w3webschool.com/blog/digital-marketing-projects-for-beginners/"/>
+        <updated>2026-12-15T11:54:12.000Z</updated>
+        <summary type="html"><![CDATA[Blog Digital Marketing Digital Marketing Projects Digital Marketing Projects for Beginners: 12 Ideas You Can Start Today Written byPoulami DalalReviewed byAnkit Singh9 min read…
+The post Digital Marketing Projects for Beginners: 12 Ideas You Can Start Today appeared first on W3 Web School Blog.]]></summary>
+        <author>
+            <name>Poulami Dalal</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Use AI Agents for Daily Digital Marketing Tasks]]></title>
+        <id>https://blog.creativeitinstitute.com/how-to-use-ai-agents-for-daily-digital-marketing-tasks</id>
+        <link href="https://blog.creativeitinstitute.com/how-to-use-ai-agents-for-daily-digital-marketing-tasks"/>
+        <updated>2026-12-15T11:10:00.000Z</updated>
+        <summary type="html"><![CDATA[AI agents can take the repetitive work off a digital marketer's plate. They research keywords, draft content, schedule social posts, test emails and build daily reports, so you have more time for strategy and creative ideas. In this guide, you'll learn what AI agents really do, which daily marketing tasks they handle best and how to set them up step by step while keeping full control of your brand. Start small, stay in the loop and watch your workflow get faster every week.]]></summary>
+        <author>
+            <name>Laravel Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why an Animation Design Course Is a Smart Career Choice in 2027]]></title>
+        <id>https://www.moople.in/blog/?p=18637</id>
+        <link href="https://www.moople.in/blog/why-an-animation-design-course-is-a-smart-career-choice-in-2027/"/>
+        <updated>2026-12-15T09:38:44.000Z</updated>
+        <summary type="html"><![CDATA[If you love drawing, gaming, or wondering how a film’s dragon was made, you have probably asked whether that passion can pay the bills. An animation design course is one of the most direct ways to find out. It teaches you to turn ideas into finished, moving work, and it leaves you with a portfolio […]
+The post Why an Animation Design Course Is a Smart Career Choice in 2027 appeared first on Moople-Institute of Animation  Design.]]></summary>
+        <author>
+            <name>Farhat Jabeen</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[دليل 1xbet الشامل في الجزائر: التسجيل، الإيداع، المكافآت والأمان]]></title>
         <id>https://www.acesoftech.com/?p=105712</id>
@@ -54,6 +86,16 @@ The post How to Use ChatGPT for Data Analysis: 10 Practical Use Cases appeared f
         <summary type="html"><![CDATA[NBajee online – Your Complete Guide to Playing in Bangladesh What is NBajee? NBajee is a full‑service online casino that also offers sports betting and live dealer games. The platform was launched a few years ago and quickly gained a reputation for a wide game library, fast payouts and a local focus on South‑Asian markets,… Continue reading NBajee online: What Bangladeshi Players Need to Know]]></summary>
         <author>
             <name>admin</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI Agent for SEO Automation: How to Save Time, Improve SEO Performance &amp; Automate Workflows]]></title>
+        <id>https://blog.creativeitinstitute.com/ai-agent-for-seo-automation</id>
+        <link href="https://blog.creativeitinstitute.com/ai-agent-for-seo-automation"/>
+        <updated>2026-12-13T19:14:00.000Z</updated>
+        <summary type="html"><![CDATA[Discover how AI agents for SEO automation can simplify keyword research, technical SEO audits, content optimisation, and competitor analysis. Explore the benefits, best AI-powered SEO tools, and practical ways to build smarter SEO workflows while saving time and improving efficiency.]]></summary>
+        <author>
+            <name>Laravel Blog</name>
         </author>
     </entry>
     <entry>
@@ -516,17 +558,6 @@ The post Hostinger is retiring its cPanel reseller hosting – what are the best
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Create a Website Wireframe: Step-by-Step Guide (2026)]]></title>
-        <id>https://www.w3webschool.com/blog/?p=48529</id>
-        <link href="https://www.w3webschool.com/blog/how-to-create-a-website-wireframe/"/>
-        <updated>2026-11-27T12:39:51.000Z</updated>
-        <summary type="html"><![CDATA[How to Create a Website Wireframe: Step-by-Step Guide With Examples Written by Poulami Dalal Reviewed by Bholanath Hore, UI UX Design Trainer Updated 27…
-The post How to Create a Website Wireframe: Step-by-Step Guide (2026) appeared first on W3 Web School Blog.]]></summary>
-        <author>
-            <name>Poulami Dalal</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Is a BCA Degree Course Worth It for a Career in IT?]]></title>
         <id>https://www.moople.in/blog/?p=18451</id>
         <link href="https://www.moople.in/blog/is-a-bca-degree-course-worth-it-for-a-career-in-it/"/>
@@ -656,26 +687,6 @@ The post Google November 2026 Core Update: 7-Step Recovery Checklist appeared fi
         <link href="https://blog.creativeitinstitute.com/how-ai-search-is-changing-the-future-of-seo"/>
         <updated>2026-11-24T11:48:46.000Z</updated>
         <summary type="html"><![CDATA[AI search is changing SEO by providing direct answers instead of only showing website links. Traditional SEO remains important, but businesses must focus on helpful content, search intent, original information, trust, and user experience. By combining SEO, AEO, and GEO strategies, businesses can improve their visibility in both traditional and AI-powered search.]]></summary>
-        <author>
-            <name>Laravel Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Beyond Google: How AI Search Is Changing the Future of SEO]]></title>
-        <id>https://blog.creativeitinstitute.com/ai-search-future-of-seo</id>
-        <link href="https://blog.creativeitinstitute.com/ai-search-future-of-seo"/>
-        <updated>2026-11-24T11:48:00.000Z</updated>
-        <summary type="html"><![CDATA[AI Search is transforming SEO by changing how people discover information. The future of SEO depends on helpful content, credibility, visibility and adapting to AI-powered search.]]></summary>
-        <author>
-            <name>Laravel Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Beyond Google: How AI Search Is Changing the Future of SEO]]></title>
-        <id>https://blog.creativeitinstitute.com/how-ai-search-is-changing-the-future-of-seo-3</id>
-        <link href="https://blog.creativeitinstitute.com/how-ai-search-is-changing-the-future-of-seo-3"/>
-        <updated>2026-11-24T11:47:00.000Z</updated>
-        <summary type="html"><![CDATA[AI Overviews and ChatGPT now answer questions before anyone clicks, and top Google results are losing more than half their clicks. But SEO isn't dying. It's evolving. Learn how AI search works, what the latest data shows, and how to become the source that AI tools quote.]]></summary>
         <author>
             <name>Laravel Blog</name>
         </author>
