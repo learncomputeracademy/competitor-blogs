@@ -1,10 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-17T04:47:08.317Z</id>
+    <id>urn:2026-12-18T04:04:34.024Z</id>
     <title>Blogs</title>
-    <updated>2026-12-17T04:47:08.317Z</updated>
+    <updated>2026-12-18T04:04:34.024Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[How to Make Videos With Claude and Video Tools (Guide) 2027]]></title>
+        <id>https://99eedu.com/?p=6138</id>
+        <link href="https://99eedu.com/how-to-make-videos-with-claude-and-video-tools-guide-2027/"/>
+        <updated>2026-12-17T10:55:50.000Z</updated>
+        <summary type="html"><![CDATA[You can make videos with Claude by letting it plan everything before you open a video tool: the idea, the script, the scene list and the prompts. For AI video creation for beginners, this is the easiest place to start, because Claude does the slow thinking and a video tool handles the footage. You don’t […]
+The post How to Make Videos With Claude and Video Tools (Guide) 2027 appeared first on 99EEDU.]]></summary>
+        <author>
+            <name>Yeash</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How to Learn SEO Step by Step: A Beginner Roadmap]]></title>
         <id>https://www.w3webschool.com/blog/?p=49279</id>
@@ -687,39 +698,6 @@ The post Is UI UX Design & AI a Good Career appeared first on Moople-Institute o
 The post Machine Learning vs Deep Learning: Differences Explained with Examples first appeared on Webskitters Academy.]]></summary>
         <author>
             <name>Ayan Sarkar</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Meta Tracking Update: 5 Things to Check Before Black Friday]]></title>
-        <id>https://99eedu.com/?p=6000</id>
-        <link href="https://99eedu.com/meta-tracking-update-5-things-to-check-before-black-friday/"/>
-        <updated>2026-11-18T13:57:33.000Z</updated>
-        <summary type="html"><![CDATA[Your ads can win the click and still lose the report. That happens when tracking breaks, and Black Friday is the worst week to find out. This Meta Pixel Update checklist gives you five checks that protect your sales data: Pixel, Conversions API, deduplication, match quality and consent.99Eedu Institute wrote this guide for students, freshers […]
-The post Meta Tracking Update: 5 Things to Check Before Black Friday appeared first on 99EEDU.]]></summary>
-        <author>
-            <name>Yeash</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why Is Workflow Automation Important in Digital Marketing Strategy?]]></title>
-        <id>https://www.moople.in/blog/?p=18249</id>
-        <link href="https://www.moople.in/blog/why-is-workflow-automation-important-in-digital-marketing-strategy/"/>
-        <updated>2026-11-18T07:47:48.000Z</updated>
-        <summary type="html"><![CDATA[Workflow automation is important in digital marketing because it hands repetitive, rule-based work to software, so marketers can spend their time on strategy, creativity and analysis. It also makes campaigns faster, more consistent and easier to measure. For anyone weighing a BBA in digital marketing course in Kolkata, this is one of the practical skills […]
-The post Why Is Workflow Automation Important in Digital Marketing Strategy? appeared first on Moople-Institute of Animation  Design.]]></summary>
-        <author>
-            <name>Farhat Jabeen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Power BI vs Tableau for Beginners: A Complete Guide]]></title>
-        <id>https://www.karmickinstitute.com/?post_type=resources&amp;p=8541</id>
-        <link href="https://www.karmickinstitute.com/resources/power-bi-vs-tableau-for-beginners/"/>
-        <updated>2026-11-18T05:21:53.000Z</updated>
-        <summary type="html"><![CDATA[So, you have decided to get into data analytics. Great career move, but when you Google “what data analytics tools to learn first”, two names show up everywhere, i.e. Power BI and Tableau. While Power BI have surpassed over 30 million monthly active users, Tableau has over 1 million users with 500 user groups. On […]
-The post Power BI vs Tableau for Beginners: A Complete Guide appeared first on Karmick Institute.]]></summary>
-        <author>
-            <name>Tanmay Das</name>
         </author>
     </entry>
 </feed>
