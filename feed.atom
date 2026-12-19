@@ -1,10 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-18T04:04:34.024Z</id>
+    <id>urn:2026-12-19T04:00:06.811Z</id>
     <title>Blogs</title>
-    <updated>2026-12-18T04:04:34.024Z</updated>
+    <updated>2026-12-19T04:00:06.811Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Why Graphic Design Is Still a Great Career in the AI Era]]></title>
+        <id>https://www.webskittersacademy.in/?p=22195</id>
+        <link href="https://www.webskittersacademy.in/why-graphic-design-is-still-a-great-career-in-the-ai-era/"/>
+        <updated>2026-12-18T14:17:18.000Z</updated>
+        <summary type="html"><![CDATA[AI can spit out layouts in seconds. Whether you need a logo, a social media post, an illustration, or a marketing visual, your chosen tool can give you anything in real time. It can even suggest colour combinations, edit images, and generate end-to-end design layouts. So, aspiring designers now wonder if learning graphic design is… Continue reading Why Graphic Design Is Still a Great Career in the AI Era
+The post Why Graphic Design Is Still a Great Career in the AI Era first appeared on Webskitters Academy.]]></summary>
+        <author>
+            <name>Ayan Sarkar</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How to Make Videos With Claude and Video Tools (Guide) 2027]]></title>
         <id>https://99eedu.com/?p=6138</id>
@@ -39,16 +50,6 @@ The post How to Get an SEO Job in India as a Fresher in 2027: Complete Career Gu
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[AI customer support Agents for small Business in Bangladesh. How AI is reshaping customer care]]></title>
-        <id>https://blog.creativeitinstitute.com/ai-customer-support-agents-for-small-business-bangladesh-growth</id>
-        <link href="https://blog.creativeitinstitute.com/ai-customer-support-agents-for-small-business-bangladesh-growth"/>
-        <updated>2026-12-15T18:00:22.000Z</updated>
-        <summary type="html"><![CDATA[Your customers message at midnight, during Eid rush and while you pack parcels. A slow reply can mean a lost sale. AI customer support agents for small business in Bangladesh answer common questions in Bangla, Banglish and English, take orders and pass sensitive chats to your team. This guide shows what research says about AI adoption, where agents help most, the risks to watch, an example from an online clothing shop, and a simple six-step plan to start small and measure results.]]></summary>
-        <author>
-            <name>Laravel Blog</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[How AI Is Transforming Software Testing and Quality Assurance]]></title>
         <id>https://weaversweb.academy/?p=9593</id>
         <link href="https://weaversweb.academy/how-ai-is-transforming-software-testing-and-quality-assurance/"/>
@@ -71,16 +72,6 @@ The post Digital Marketing Projects for Beginners: 12 Ideas You Can Start Today 
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Use AI Agents for Daily Digital Marketing Tasks]]></title>
-        <id>https://blog.creativeitinstitute.com/how-to-use-ai-agents-for-daily-digital-marketing-tasks</id>
-        <link href="https://blog.creativeitinstitute.com/how-to-use-ai-agents-for-daily-digital-marketing-tasks"/>
-        <updated>2026-12-15T11:10:00.000Z</updated>
-        <summary type="html"><![CDATA[AI agents can take the repetitive work off a digital marketer's plate. They research keywords, draft content, schedule social posts, test emails and build daily reports, so you have more time for strategy and creative ideas. In this guide, you'll learn what AI agents really do, which daily marketing tasks they handle best and how to set them up step by step while keeping full control of your brand. Start small, stay in the loop and watch your workflow get faster every week.]]></summary>
-        <author>
-            <name>Laravel Blog</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Why an Animation Design Course Is a Smart Career Choice in 2027]]></title>
         <id>https://www.moople.in/blog/?p=18637</id>
         <link href="https://www.moople.in/blog/why-an-animation-design-course-is-a-smart-career-choice-in-2027/"/>
@@ -100,106 +91,6 @@ The post Why an Animation Design Course Is a Smart Career Choice in 2027 appeare
 The post How to Use ChatGPT for Data Analysis: 10 Practical Use Cases appeared first on Karmick Institute.]]></summary>
         <author>
             <name>Tanmay Das</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Types of Agent in AI Diagram : Smart Learning Guide For Beginners]]></title>
-        <id>https://blog.creativeitinstitute.com/types-of-agent-in-ai-diagram</id>
-        <link href="https://blog.creativeitinstitute.com/types-of-agent-in-ai-diagram"/>
-        <updated>2026-12-14T05:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Want to understand how AI agents work and make decisions? This beginner-friendly guide to the types of agent in AI diagram explores five main types: Simple Reflex, Model-Based, Goal-Based, Utility-Based, and Learning Agents. With easy diagrams and real-world examples, you'll learn how each agent works, makes decisions, and differs from the others. Even if you're new to AI, this guide will help you understand the basics without getting lost in complicated technical terms.]]></summary>
-        <author>
-            <name>Laravel Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Agent for SEO Automation: How to Save Time, Improve SEO Performance &amp; Automate Workflows]]></title>
-        <id>https://blog.creativeitinstitute.com/ai-agent-for-seo-automation</id>
-        <link href="https://blog.creativeitinstitute.com/ai-agent-for-seo-automation"/>
-        <updated>2026-12-13T19:14:00.000Z</updated>
-        <summary type="html"><![CDATA[Discover how AI agents for SEO automation can simplify keyword research, technical SEO audits, content optimisation, and competitor analysis. Explore the benefits, best AI-powered SEO tools, and practical ways to build smarter SEO workflows while saving time and improving efficiency.]]></summary>
-        <author>
-            <name>Laravel Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Agents in Social Media marketing: Uses, Benefits and Risks.]]></title>
-        <id>https://blog.creativeitinstitute.com/ai-agents-in-social-media-marketing-uses-benefits-risks</id>
-        <link href="https://blog.creativeitinstitute.com/ai-agents-in-social-media-marketing-uses-benefits-risks"/>
-        <updated>2026-12-13T18:03:06.000Z</updated>
-        <summary type="html"><![CDATA[AI agents are changing social media marketing from manual tasks to goal-driven workflows across connected platforms. Learn how they handle content planning, listening, inbox replies, and ad tweaks—along with key benefits, risks, and safe rollout steps.]]></summary>
-        <author>
-            <name>Laravel Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Agents in Social Media Marketing : A Simple Beginners Guide]]></title>
-        <id>https://blog.creativeitinstitute.com/ai-agents-for-social-media-marketing</id>
-        <link href="https://blog.creativeitinstitute.com/ai-agents-for-social-media-marketing"/>
-        <updated>2026-12-13T17:33:00.000Z</updated>
-        <summary type="html"><![CDATA[AI agents in social media marketing are software tools that plan content, schedule posts, sort comments and track trends with little supervision. They save time, work 24/7 and reveal data patterns, but risk fake-sounding replies, errors and privacy issues. The best approach: start with one small task, let humans review output, label AI replies, and keep people in charge of strategy and trust.]]></summary>
-        <author>
-            <name>Laravel Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Agents in Social Media Marketing: Benefits, Tools and Use Cases]]></title>
-        <id>https://blog.creativeitinstitute.com/ai-agents-in-social-media-marketing-2</id>
-        <link href="https://blog.creativeitinstitute.com/ai-agents-in-social-media-marketing-2"/>
-        <updated>2026-12-13T15:41:00.000Z</updated>
-        <summary type="html"><![CDATA[AI agents in social media marketing are software that works toward a goal within limits you set. They research topics, draft posts, suggest schedules, sort DMs and report on results. They follow a plan, act, evaluate and improve loop. Start with low-risk tasks, choose tools by platform fit, approval controls and quality, and keep humans in charge of strategy, complaints and big announcements.]]></summary>
-        <author>
-            <name>Laravel Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How AI Agents Are Transforming Digital Marketing Automation in 2026]]></title>
-        <id>https://blog.creativeitinstitute.com/ai-agents-digital-marketing-automation</id>
-        <link href="https://blog.creativeitinstitute.com/ai-agents-digital-marketing-automation"/>
-        <updated>2026-12-13T14:18:00.000Z</updated>
-        <summary type="html"><![CDATA[Discover how AI agents are transforming digital marketing automation in 2026. Explore their benefits, popular tools, real-world applications, challenges, and future possibilities.]]></summary>
-        <author>
-            <name>Laravel Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[5 Best AI Agent Tools for Business to Automate Your Busywork]]></title>
-        <id>https://blog.creativeitinstitute.com/5-best-ai-agent-tools</id>
-        <link href="https://blog.creativeitinstitute.com/5-best-ai-agent-tools"/>
-        <updated>2026-12-13T13:09:00.000Z</updated>
-        <summary type="html"><![CDATA[Looking for the best AI agent tools for business? Compare five top platforms, from Zapier Agents to CrewAI. Choose the right tool. Test it with a small pilot. Cut hours of routine work. Start automating today.]]></summary>
-        <author>
-            <name>Laravel Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Agents in Social Media Marketing: Transitioning from Automation to Connection]]></title>
-        <id>https://blog.creativeitinstitute.com/ai-agents-in-social-media-marketing</id>
-        <link href="https://blog.creativeitinstitute.com/ai-agents-in-social-media-marketing"/>
-        <updated>2026-12-13T09:44:00.000Z</updated>
-        <summary type="html"><![CDATA[Learn how intelligent content generation, audience analysis, automated management, customer service, and more intelligent advertising are all ways that AI agents are revolutionizing social media marketing. Discover how companies may improve consumer interactions and attain more successful digital marketing outcomes by fusing artificial intelligence with human creativity.]]></summary>
-        <author>
-            <name>Laravel Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI-Driven Digital Marketing: A Beginner&#039;s Guide]]></title>
-        <id>https://blog.creativeitinstitute.com/ai-driven-digital-marketing</id>
-        <link href="https://blog.creativeitinstitute.com/ai-driven-digital-marketing"/>
-        <updated>2026-12-13T03:38:00.000Z</updated>
-        <summary type="html"><![CDATA[AI driven digital marketing helps businesses reach the right audience with less guesswork. With AI-powered marketing, you can understand customers, create better content, and automate daily tasks. Learn how AI in digital marketing improves SEO, social media, email, and ads. Explore useful AI tools for digital marketing that save time, support smarter decisions, and help your business grow.]]></summary>
-        <author>
-            <name>Laravel Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Agents for Content Marketing in Bangladesh: A Guide]]></title>
-        <id>https://blog.creativeitinstitute.com/ai-agents-for-content-marketing-in-bangladesh</id>
-        <link href="https://blog.creativeitinstitute.com/ai-agents-for-content-marketing-in-bangladesh"/>
-        <updated>2026-12-12T12:50:00.000Z</updated>
-        <summary type="html"><![CDATA[AI agents for content marketing in Bangladesh can take a lot off your plate. Think of posts that plan themselves, captions in Bangla or English and inbox replies that never wait. So how do they work, and which tools are worth your time? This guide walks you through it all, from honest pros and cons to a real Eid campaign. Best of all, you get a simple 30-day plan to start right away.]]></summary>
-        <author>
-            <name>Laravel Blog</name>
         </author>
     </entry>
     <entry>
@@ -522,16 +413,6 @@ The post Is a BCA Degree Course Worth It for a Career in IT? appeared first on M
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[SEO for Small Business Made Simple for Steady 2026 Growth]]></title>
-        <id>https://blog.creativeitinstitute.com/seo-for-small-business-6</id>
-        <link href="https://blog.creativeitinstitute.com/seo-for-small-business-6"/>
-        <updated>2026-11-26T04:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Discover 9 simple SEO strategies for small businesses in 2026. Learn keyword research, Google Business Profile optimization, quality backlinks, local SEO, and more to increase website traffic, improve search rankings, and grow your business.]]></summary>
-        <author>
-            <name>Laravel Blog</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[How Much Coding Is Required for a Data Analyst?]]></title>
         <id>https://www.karmickinstitute.com/?post_type=resources&amp;p=8558</id>
         <link href="https://www.karmickinstitute.com/resources/how-much-coding-is-required-for-a-data-analyst/"/>
@@ -540,26 +421,6 @@ The post Is a BCA Degree Course Worth It for a Career in IT? appeared first on M
 The post How Much Coding Is Required for a Data Analyst? appeared first on Karmick Institute.]]></summary>
         <author>
             <name>Tanmay Das</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Future of AI Search SEO: Winning Visibility Beyond Blue Links]]></title>
-        <id>https://blog.creativeitinstitute.com/ai-search-seo-visibility-guide</id>
-        <link href="https://blog.creativeitinstitute.com/ai-search-seo-visibility-guide"/>
-        <updated>2026-11-25T09:42:08.000Z</updated>
-        <summary type="html"><![CDATA[AI search is shifting SEO beyond traditional blue links and click-throughs, as users now get direct answers inside AI summaries. Winning visibility requires optimizing for Generative Engine Optimization (GEO) and Answer Engine Optimization (AEO): publishing clear, concise answers, structured data, original research, and earning trusted brand mentions so AI models cite your content as an authoritative source.]]></summary>
-        <author>
-            <name>Laravel Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Search SEO: The Future of Digital Discovery]]></title>
-        <id>https://blog.creativeitinstitute.com/ai-search-changing-future-of-seo</id>
-        <link href="https://blog.creativeitinstitute.com/ai-search-changing-future-of-seo"/>
-        <updated>2026-11-25T09:13:54.000Z</updated>
-        <summary type="html"><![CDATA[Discover how AI is transforming the future of SEO and changing the way people search for information online. Explore AI Search SEO, Generative Engine Optimization (GEO), and Answer Engine Optimization (AEO), while understanding their impact on website traffic, brand visibility, and digital marketing. Learn practical strategies to create valuable content, improve online presence, and stay ahead in the evolving world of AI-powered search.]]></summary>
-        <author>
-            <name>Laravel Blog</name>
         </author>
     </entry>
     <entry>
@@ -574,16 +435,6 @@ The post Best Colleges for BBA in Digital Marketing to Become a Digital Marketin
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[SEO for Small Business to Attract Customers Every Day]]></title>
-        <id>https://blog.creativeitinstitute.com/discover-how-seo-helps-small-businesses-improve-online-visibility-attract-potential-customers-boost-google-rankings-and-generate-consistent-organic-traffic-for-long-term-growth</id>
-        <link href="https://blog.creativeitinstitute.com/discover-how-seo-helps-small-businesses-improve-online-visibility-attract-potential-customers-boost-google-rankings-and-generate-consistent-organic-traffic-for-long-term-growth"/>
-        <updated>2026-11-24T19:30:00.000Z</updated>
-        <summary type="html"><![CDATA[Discover 7 practical SEO strategies for small businesses in 2026. Learn how to choose the right keywords, create valuable content, optimize website pages, and strengthen local SEO to improve Google rankings, attract potential customers, increase organic traffic, and grow your business consistently.]]></summary>
-        <author>
-            <name>Laravel Blog</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Google November 2026 Core Update: 7-Step Recovery Checklist]]></title>
         <id>https://99eedu.com/?p=6031</id>
         <link href="https://99eedu.com/google-november-2026-core-update-7-step-recovery-checklist/"/>
@@ -592,46 +443,6 @@ The post Best Colleges for BBA in Digital Marketing to Become a Digital Marketin
 The post Google November 2026 Core Update: 7-Step Recovery Checklist appeared first on 99EEDU.]]></summary>
         <author>
             <name>Yeash</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How AI Search Is Changing the Future of SEO in 2026]]></title>
-        <id>https://blog.creativeitinstitute.com/how-ai-search-changing-future-seo</id>
-        <link href="https://blog.creativeitinstitute.com/how-ai-search-changing-future-seo"/>
-        <updated>2026-11-24T12:08:52.000Z</updated>
-        <summary type="html"><![CDATA[How AI Search Is Changing the Future of SEO is reshaping how people discover information online. This guide explains how AI-powered search differs from traditional search, how it affects website visibility, and what its benefits and challenges mean for businesses and content creators. Learn practical ways to adapt your SEO strategy with helpful, trustworthy content, relevant information, clear answers, search intent, and a better user experience to stay competitive in 2026.]]></summary>
-        <author>
-            <name>Laravel Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Beyond Google: How AI Search Is Reshaping the Future of SEO]]></title>
-        <id>https://blog.creativeitinstitute.com/beyond-google-ai-search-seo</id>
-        <link href="https://blog.creativeitinstitute.com/beyond-google-ai-search-seo"/>
-        <updated>2026-11-24T11:53:08.000Z</updated>
-        <summary type="html"><![CDATA[AI search has not made traditional SEO useless; it has changed its purpose. Businesses must combine SEO, AEO, and GEO to improve their online visibility, build authority, earn AI citations, and attract potential customers. The future of digital marketing belongs to brands that provide reliable information and establish trust across both traditional search engines and AI-powered platforms.]]></summary>
-        <author>
-            <name>Laravel Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Beyond Google: How AI Search Is Changing the Future of SEO]]></title>
-        <id>https://blog.creativeitinstitute.com/how-ai-search-is-changing-seo</id>
-        <link href="https://blog.creativeitinstitute.com/how-ai-search-is-changing-seo"/>
-        <updated>2026-11-24T11:49:49.000Z</updated>
-        <summary type="html"><![CDATA[The rise of Retrieval-Augmented Generation (RAG) and AI Overviews is dismantling the traditional ten-blue-links model. Discover how to pivot from lexical keyword matching to Generative Engine Optimization (GEO) and verifiable E-E-A-T to future-proof your organic search strategy.]]></summary>
-        <author>
-            <name>Laravel Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How AI Search Is Changing the Future of SEO: Adapting to a New Era of Digital Discovery]]></title>
-        <id>https://blog.creativeitinstitute.com/how-ai-search-is-changing-the-future-of-seo-2</id>
-        <link href="https://blog.creativeitinstitute.com/how-ai-search-is-changing-the-future-of-seo-2"/>
-        <updated>2026-11-24T11:49:00.000Z</updated>
-        <summary type="html"><![CDATA[This blog explores how artificial intelligence is transforming the future of Search Engine Optimization (SEO) and digital marketing. It highlights the rise of AI-powered search engines, the importance of Generative Engine Optimization (GEO), and how businesses and digital marketers can adapt their strategies to stay visible and competitive in the evolving digital landscape.]]></summary>
-        <author>
-            <name>Laravel Blog</name>
         </author>
     </entry>
     <entry>
