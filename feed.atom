@@ -1,10 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-23T04:55:11.748Z</id>
+    <id>urn:2026-12-24T05:00:05.790Z</id>
     <title>Blogs</title>
-    <updated>2026-12-23T04:55:11.748Z</updated>
+    <updated>2026-12-24T05:00:05.790Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[How to Start an IT Career Without an Engineering Degree]]></title>
+        <id>https://www.karmickinstitute.com/?post_type=resources&amp;p=8630</id>
+        <link href="https://www.karmickinstitute.com/resources/start-it-career-without-engineering-degree/"/>
+        <updated>2026-12-23T09:53:29.000Z</updated>
+        <summary type="html"><![CDATA[At some point, a person has been told or perhaps subconsciously accepted that only those with a B.Tech degree can enter the IT profession. However, this is not true. Those who have studied BCom, BSc or even BA, there are still IT jobs without an engineering degree available to you in the tech field. So […]
+The post How to Start an IT Career Without an Engineering Degree appeared first on Karmick Institute.]]></summary>
+        <author>
+            <name>Tanmay Das</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI Agents for Digital Marketing Automation]]></title>
+        <id>https://blog.creativeitinstitute.com/ai-agents</id>
+        <link href="https://blog.creativeitinstitute.com/ai-agents"/>
+        <updated>2026-12-22T16:48:00.000Z</updated>
+        <summary type="html"><![CDATA[AI agents are transforming digital marketing by automating content creation, social media, customer support, SEO, and advertising. They save time, improve productivity, personalize customer experiences, and support better decisions. Tools like ChatGPT, Zapier, HubSpot, Jasper, and Make help marketers work efficiently. However, privacy, security, cost, and accuracy remain challenges. The future of digital marketing depends on combining AI technology with human creativity and supervision.]]></summary>
+        <author>
+            <name>Laravel Blog</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[VFX Course for Beginners: Learn VFX from Scratch in 2027]]></title>
         <id>https://www.moople.in/blog/?p=18665</id>
@@ -25,6 +46,16 @@ The post VFX Course for Beginners: Learn VFX from Scratch in 2027 appeared first
 The post What Does a Data Analyst Do? A Complete Career Guide appeared first on Karmick Institute.]]></summary>
         <author>
             <name>Tanmay Das</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Rational Agent in AI: The Future of Smarter Digital Marketing Strategies]]></title>
+        <id>https://blog.creativeitinstitute.com/rational-ai-agent-in-ai</id>
+        <link href="https://blog.creativeitinstitute.com/rational-ai-agent-in-ai"/>
+        <updated>2026-12-21T11:30:00.000Z</updated>
+        <summary type="html"><![CDATA[AI is transforming digital marketing, and Rational Agent in AI is playing an important role in this change. These intelligent systems analyze information, understand customer behavior, and make smart decisions to improve marketing strategies. From SEO and online advertising to customer targeting and personalization, rational agents help businesses save time, improve productivity, and reach the right audience. Discover how they are shaping the future of smarter digital marketing.]]></summary>
+        <author>
+            <name>Laravel Blog</name>
         </author>
     </entry>
     <entry>
@@ -173,6 +204,17 @@ The post How to Get an SEO Job in India as a Fresher in 2027: Complete Career Gu
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[How AI Is Transforming Software Testing and Quality Assurance]]></title>
+        <id>https://weaversweb.academy/?p=9593</id>
+        <link href="https://weaversweb.academy/how-ai-is-transforming-software-testing-and-quality-assurance/"/>
+        <updated>2026-12-15T12:38:02.000Z</updated>
+        <summary type="html"><![CDATA[During the last Diwali, a young man waited for months to buy a phone at a discounted rate. During the midnight, he tapped “pay now” and then came the unexpected twist. The screen froze and the payment failed. The stock was cleared in seconds and because of this, he deleted the app in frustration. One […]
+The post How AI Is Transforming Software Testing and Quality Assurance appeared first on Best IT Training Institute in Kolkata - Weavers Web Academy.]]></summary>
+        <author>
+            <name>C9QXINzrukjG4lXN7o</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Digital Marketing Projects for Beginners: 12 Ideas You Can Start Today]]></title>
         <id>https://www.w3webschool.com/blog/?p=49273</id>
         <link href="https://www.w3webschool.com/blog/digital-marketing-projects-for-beginners/"/>
@@ -307,26 +349,6 @@ The post How to Use ChatGPT for Data Analysis: 10 Practical Use Cases appeared f
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[AI-Driven Digital Marketing: A Beginner&#039;s Guide]]></title>
-        <id>https://blog.creativeitinstitute.com/ai-driven-digital-marketing</id>
-        <link href="https://blog.creativeitinstitute.com/ai-driven-digital-marketing"/>
-        <updated>2026-12-13T03:38:00.000Z</updated>
-        <summary type="html"><![CDATA[AI driven digital marketing helps businesses reach the right audience with less guesswork. With AI-powered marketing, you can understand customers, create better content, and automate daily tasks. Learn how AI in digital marketing improves SEO, social media, email, and ads. Explore useful AI tools for digital marketing that save time, support smarter decisions, and help your business grow.]]></summary>
-        <author>
-            <name>Laravel Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Agents for Content Marketing in Bangladesh: A Guide]]></title>
-        <id>https://blog.creativeitinstitute.com/ai-agents-for-content-marketing-in-bangladesh</id>
-        <link href="https://blog.creativeitinstitute.com/ai-agents-for-content-marketing-in-bangladesh"/>
-        <updated>2026-12-12T12:50:00.000Z</updated>
-        <summary type="html"><![CDATA[AI agents for content marketing in Bangladesh can take a lot off your plate. Think of posts that plan themselves, captions in Bangla or English and inbox replies that never wait. So how do they work, and which tools are worth your time? This guide walks you through it all, from honest pros and cons to a real Eid campaign. Best of all, you get a simple 30-day plan to start right away.]]></summary>
-        <author>
-            <name>Laravel Blog</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Best Graphic Design Institutes in Kolkata and How to Choose]]></title>
         <id>https://www.w3webschool.com/blog/?p=49201</id>
         <link href="https://www.w3webschool.com/blog/best-graphic-design-institutes-in-kolkata/"/>
@@ -390,6 +412,17 @@ The post 41 ChatGPT Prompts for Digital Marketing (Copy and Paste) appeared firs
 The post AEO vs GEO vs SEO: Skills Marketers Need in 2027 first appeared on Webskitters Academy.]]></summary>
         <author>
             <name>Ayan Sarkar</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Can You Learn Generative AI Without a Coding Background?]]></title>
+        <id>https://weaversweb.academy/?p=9563</id>
+        <link href="https://weaversweb.academy/can-you-learn-generative-ai-without-a-coding-background/"/>
+        <updated>2026-12-09T10:34:37.000Z</updated>
+        <summary type="html"><![CDATA[AI has emerged as one of the most significant technological updates of the modern age. What was once marketed as an advanced future technology has now ventured into nearly every field. You can find multiple AI platforms that can write code and content, generate images, and prepare presentations with a few simple instructions. With the […]
+The post Can You Learn Generative AI Without a Coding Background? appeared first on Best IT Training Institute in Kolkata - Weavers Web Academy.]]></summary>
+        <author>
+            <name>pHiRG2bhEP2WjK3LQ3</name>
         </author>
     </entry>
     <entry>
@@ -467,6 +500,17 @@ The post Data Analyst Salary in India: Freshers to Senior (By City and Skill) ap
 The post 20 Best Business Listing Sites in India for Local SEO appeared first on W3 Web School Blog.]]></summary>
         <author>
             <name>Poulami Dalal</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Best Job-Oriented Courses for a Bright Future in the IT Sector]]></title>
+        <id>https://weaversweb.academy/?p=9475</id>
+        <link href="https://weaversweb.academy/best-job-oriented-courses-for-a-bright-future-in-the-it-sector/"/>
+        <updated>2026-12-04T07:08:07.000Z</updated>
+        <summary type="html"><![CDATA[You find a job opening that looks perfect for you, and then comes the main twist. You read the job description. The company wants skills which you have never learned in college and experiences which you have never been part of. You close the listing and continue the never-ending loop of searching. Over there, again, […]
+The post Best Job-Oriented Courses for a Bright Future in the IT Sector appeared first on Best IT Training Institute in Kolkata - Weavers Web Academy.]]></summary>
+        <author>
+            <name>C9QXINzrukjG4lXN7o</name>
         </author>
     </entry>
     <entry>
@@ -630,28 +674,6 @@ The post How Much Coding Is Required for a Data Analyst? appeared first on Karmi
         <updated>2026-11-25T08:36:18.000Z</updated>
         <summary type="html"><![CDATA[The best colleges for BBA in digital marketing are the ones that make you run campaigns, not just memorise definitions. If you are choosing after Class 12, judge every option on four things: how early digital marketing appears in the syllabus, which tools you actually use, whether faculty have worked in the field, and how […]
 The post Best Colleges for BBA in Digital Marketing to Become a Digital Marketing Professional appeared first on Moople-Institute of Animation  Design.]]></summary>
-        <author>
-            <name>Farhat Jabeen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Google November 2026 Core Update: 7-Step Recovery Checklist]]></title>
-        <id>https://99eedu.com/?p=6031</id>
-        <link href="https://99eedu.com/google-november-2026-core-update-7-step-recovery-checklist/"/>
-        <updated>2026-11-24T12:44:24.000Z</updated>
-        <summary type="html"><![CDATA[Your first real website just lost half its clicks, and now you’re doubting everything you learned. Breathe. Google’s November 2026 core update started on 10 November, and plenty of student blogs and portfolios are swinging right now. At 99Eedu Institute, we wrote this Google core update recovery checklist for students, graduates and freshers. Seven steps. […]
-The post Google November 2026 Core Update: 7-Step Recovery Checklist appeared first on 99EEDU.]]></summary>
-        <author>
-            <name>Yeash</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Video Editing Full Course to Master Multicam Editing Step by Step]]></title>
-        <id>https://www.moople.in/blog/?p=18418</id>
-        <link href="https://www.moople.in/blog/video-editing-full-course-to-master-multicam-editing-step-by-step/"/>
-        <updated>2026-11-24T11:20:05.000Z</updated>
-        <summary type="html"><![CDATA[A video editing full course should take you from importing your first clip to delivering a finished, multi-camera project. Multicam editing is the best test of that journey. Interviews, live events, podcasts, college fests and music performances are usually shot with two or more cameras, and cutting between them cleanly is a skill clients pay […]
-The post Video Editing Full Course to Master Multicam Editing Step by Step appeared first on Moople-Institute of Animation  Design.]]></summary>
         <author>
             <name>Farhat Jabeen</name>
         </author>
