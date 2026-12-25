@@ -1,10 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-24T05:00:05.790Z</id>
+    <id>urn:2026-12-25T04:49:53.702Z</id>
     <title>Blogs</title>
-    <updated>2026-12-24T05:00:05.790Z</updated>
+    <updated>2026-12-25T04:49:53.702Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[How to Build an AI Agent with n8n: 5 Steps to Start Today]]></title>
+        <id>https://www.webskittersacademy.in/?p=22191</id>
+        <link href="https://www.webskittersacademy.in/how-to-build-an-ai-agent-with-n8n-5-steps-to-start-today/"/>
+        <updated>2026-12-24T13:00:03.000Z</updated>
+        <summary type="html"><![CDATA[Imagine: You have an AI assistant that does more than simply answer questions. It understands requests, finds information, uses connected tools, and completes tasks based on the instructions you give. So, how can you build this kind of assistant? You don’t have to build an entire application from scratch. With n8n, you can connect an… Continue reading How to Build an AI Agent with n8n: 5 Steps to Start Today
+The post How to Build an AI Agent with n8n: 5 Steps to Start Today first appeared on Webskitters Academy.]]></summary>
+        <author>
+            <name>Ayan Sarkar</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Create a Google Business Profile: Step-by-Step Guide]]></title>
+        <id>https://www.w3webschool.com/blog/?p=51480</id>
+        <link href="https://www.w3webschool.com/blog/how-to-create-google-business-profile/"/>
+        <updated>2026-12-24T06:26:37.000Z</updated>
+        <summary type="html"><![CDATA[Blog Digital Marketing Google Business Profile How to Create a Google Business Profile: Step-by-Step Guide Written byPoulami DalalTopic trainerAnkit Singh7 min read Search for…
+The post How to Create a Google Business Profile: Step-by-Step Guide appeared first on W3 Web School Blog.]]></summary>
+        <author>
+            <name>Poulami Dalal</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How to Start an IT Career Without an Engineering Degree]]></title>
         <id>https://www.karmickinstitute.com/?post_type=resources&amp;p=8630</id>
@@ -63,7 +85,6 @@ The post What Does a Data Analyst Do? A Complete Career Guide appeared first on 
         <id>https://blog.creativeitinstitute.com/ai-marketing-optimization-2</id>
         <link href="https://blog.creativeitinstitute.com/ai-marketing-optimization-2"/>
         <updated>2026-12-20T13:20:00.000Z</updated>
-        <summary type="html"><![CDATA[Learn how AI marketing optimization improves ROI, saves time, and boosts sales. Discover the best AI tools, strategies, and tips for your business.]]></summary>
         <author>
             <name>Laravel Blog</name>
         </author>
@@ -591,17 +612,6 @@ The post How to Choose the Right SEO and AI Marketing Course in Kolkata appeared
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Digital Marketing Course for Working Professionals: A Guide]]></title>
-        <id>https://www.w3webschool.com/blog/?p=48778</id>
-        <link href="https://www.w3webschool.com/blog/digital-marketing-course-for-working-professionals/"/>
-        <updated>2026-12-02T06:07:49.000Z</updated>
-        <summary type="html"><![CDATA[Blog › Digital marketing › Working professionals Digital Marketing Course for Working Professionals: How to Learn Without Quitting Your Job Written byPoulami DalalReviewed byShaheel…
-The post Digital Marketing Course for Working Professionals: A Guide appeared first on W3 Web School Blog.]]></summary>
-        <author>
-            <name>W3 WEB SCHOOL</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Online Digital Marketing Course in South Kolkata – Complete Guide]]></title>
         <id>https://99eedu.com/?p=5215</id>
         <link href="https://99eedu.com/online-digital-marketing-course-in-south-kolkata-complete-guide/"/>
@@ -652,28 +662,6 @@ The post Can a Commerce Graduate Become a Data Analyst in 2027? A Step-by-Step R
         <updated>2026-11-26T06:38:13.000Z</updated>
         <summary type="html"><![CDATA[Yes, A BCA degree course is worth it for an IT career, provided you use those years to build skills an employer can test, not just marks on a transcript. The degree opens the door. Your projects, internships and one sharp specialisation decide how far you walk through it. Here is the reasoning, the numbers […]
 The post Is a BCA Degree Course Worth It for a Career in IT? appeared first on Moople-Institute of Animation  Design.]]></summary>
-        <author>
-            <name>Farhat Jabeen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Much Coding Is Required for a Data Analyst?]]></title>
-        <id>https://www.karmickinstitute.com/?post_type=resources&amp;p=8558</id>
-        <link href="https://www.karmickinstitute.com/resources/how-much-coding-is-required-for-a-data-analyst/"/>
-        <updated>2026-11-25T12:36:09.000Z</updated>
-        <summary type="html"><![CDATA[Do I need to be good at coding to become a data analyst? It’s the question that stops half of all beginners before they even start. Here’s the short answer: you need some coding in data analysis, but much less than you fear. The coding part is smaller than you would expect: a bit of […]
-The post How Much Coding Is Required for a Data Analyst? appeared first on Karmick Institute.]]></summary>
-        <author>
-            <name>Tanmay Das</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Best Colleges for BBA in Digital Marketing to Become a Digital Marketing Professional]]></title>
-        <id>https://www.moople.in/blog/?p=18427</id>
-        <link href="https://www.moople.in/blog/best-colleges-for-bba-in-digital-marketing-to-build-your-career/"/>
-        <updated>2026-11-25T08:36:18.000Z</updated>
-        <summary type="html"><![CDATA[The best colleges for BBA in digital marketing are the ones that make you run campaigns, not just memorise definitions. If you are choosing after Class 12, judge every option on four things: how early digital marketing appears in the syllabus, which tools you actually use, whether faculty have worked in the field, and how […]
-The post Best Colleges for BBA in Digital Marketing to Become a Digital Marketing Professional appeared first on Moople-Institute of Animation  Design.]]></summary>
         <author>
             <name>Farhat Jabeen</name>
         </author>
