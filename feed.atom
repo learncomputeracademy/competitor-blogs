@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-27T04:34:06.722Z</id>
+    <id>urn:2026-12-28T04:59:51.884Z</id>
     <title>Blogs</title>
-    <updated>2026-12-27T04:34:06.722Z</updated>
+    <updated>2026-12-28T04:59:51.884Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
     <entry>
@@ -14,6 +14,16 @@
 The post How to Create a Google Ads Campaign Without Wasting Your First Budget appeared first on W3 Web School Blog.]]></summary>
         <author>
             <name>Poulami Dalal</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ROAS in Bangladesh: Why 3x ROAS Doesn&#039;t Always Mean Profit – A Break-Even Guide for E-commerce Businesses]]></title>
+        <id>https://blog.creativeitinstitute.com/roas-in-bangladesh</id>
+        <link href="https://blog.creativeitinstitute.com/roas-in-bangladesh"/>
+        <updated>2026-12-25T17:22:00.000Z</updated>
+        <summary type="html"><![CDATA[A 3x ROAS can still lose money. Learn what ROAS in digital marketing means, how to read it in Google Ads and Facebook Ads, and how Bangladeshi online sellers can find true break-even ROAS using product cost, courier charges and returned parcels.]]></summary>
+        <author>
+            <name>Laravel Blog</name>
         </author>
     </entry>
     <entry>
@@ -378,16 +388,6 @@ The post How to Use ChatGPT for Data Analysis: 10 Practical Use Cases appeared f
         <link href="https://blog.creativeitinstitute.com/5-best-ai-agent-tools"/>
         <updated>2026-12-13T13:09:00.000Z</updated>
         <summary type="html"><![CDATA[Looking for the best AI agent tools for business? Compare five top platforms, from Zapier Agents to CrewAI. Choose the right tool. Test it with a small pilot. Cut hours of routine work. Start automating today.]]></summary>
-        <author>
-            <name>Laravel Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Agents in Social Media Marketing: Transitioning from Automation to Connection]]></title>
-        <id>https://blog.creativeitinstitute.com/ai-agents-in-social-media-marketing</id>
-        <link href="https://blog.creativeitinstitute.com/ai-agents-in-social-media-marketing"/>
-        <updated>2026-12-13T09:44:00.000Z</updated>
-        <summary type="html"><![CDATA[Learn how intelligent content generation, audience analysis, automated management, customer service, and more intelligent advertising are all ways that AI agents are revolutionizing social media marketing. Discover how companies may improve consumer interactions and attain more successful digital marketing outcomes by fusing artificial intelligence with human creativity.]]></summary>
         <author>
             <name>Laravel Blog</name>
         </author>
