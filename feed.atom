@@ -1,10 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-30T05:07:55.961Z</id>
+    <id>urn:2026-12-31T05:11:39.707Z</id>
     <title>Blogs</title>
-    <updated>2026-12-30T05:07:55.961Z</updated>
+    <updated>2026-12-31T05:11:39.707Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[AI for Data Analytics: Tools, Techniques, Salaries, Benefits, Career Scope, and More]]></title>
+        <id>https://www.karmickinstitute.com/?post_type=resources&amp;p=8640</id>
+        <link href="https://www.karmickinstitute.com/resources/ai-for-data-analytics-tools-techniques-salaries-career/"/>
+        <updated>2026-12-30T08:08:31.000Z</updated>
+        <summary type="html"><![CDATA[Your food delivery apps seem to know when you are craving biryani, and then streaming apps suggest only those series you might watch and ‘binge’. While this may seem magical, companies analyse vast amounts of information in the background to identify trends and anticipate what you may want. The most interesting part is that you […]
+The post AI for Data Analytics: Tools, Techniques, Salaries, Benefits, Career Scope, and More appeared first on Karmick Institute.]]></summary>
+        <author>
+            <name>Tanmay Das</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Digital Marketing Internship: What You Do, What You Earn and How to Get One]]></title>
+        <id>https://www.w3webschool.com/blog/?p=51571</id>
+        <link href="https://www.w3webschool.com/blog/digital-marketing-internship/"/>
+        <updated>2026-12-30T05:55:00.000Z</updated>
+        <summary type="html"><![CDATA[Blog Digital Marketing Digital Marketing Internship Digital Marketing Internship: What You Do, What You Earn and How to Get One Written byPoulami DalalTopic trainerAnkit…
+The post Digital Marketing Internship: What You Do, What You Earn and How to Get One appeared first on W3 Web School Blog.]]></summary>
+        <author>
+            <name>Poulami Dalal</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Video Editing Course in Kolkata: Trending Skills to Learn in 2027]]></title>
         <id>https://99eedu.com/?p=6156</id>
@@ -602,17 +624,6 @@ The post Top AI Tools for Digital Marketing Students appeared first on W3 Web Sc
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Google Analytics 4 Tutorial for Beginners: Set Up GA4 Step by Step]]></title>
-        <id>https://www.w3webschool.com/blog/?p=49085</id>
-        <link href="https://www.w3webschool.com/blog/google-analytics-4-tutorial/"/>
-        <updated>2026-12-06T06:05:35.000Z</updated>
-        <summary type="html"><![CDATA[Blog Digital Marketing Google Analytics 4 tutorial Google Analytics 4 Tutorial for Beginners: Set Up, Track and Read Reports Written byAnkit SinghReviewed byShaheel KhanUpdated…
-The post Google Analytics 4 Tutorial for Beginners: Set Up GA4 Step by Step appeared first on W3 Web School Blog.]]></summary>
-        <author>
-            <name>Shaheel Khan</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Best Job-Oriented Courses for a Bright Future in the IT Sector]]></title>
         <id>https://weaversweb.academy/?p=9475</id>
         <link href="https://weaversweb.academy/best-job-oriented-courses-for-a-bright-future-in-the-it-sector/"/>
@@ -654,28 +665,6 @@ The post Game Development Course: Explore Object-Oriented Programming in Games a
 The post How to Choose the Right SEO and AI Marketing Course in Kolkata appeared first on 99EEDU.]]></summary>
         <author>
             <name>Yeash</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Online Digital Marketing Course in South Kolkata – Complete Guide]]></title>
-        <id>https://99eedu.com/?p=5215</id>
-        <link href="https://99eedu.com/online-digital-marketing-course-in-south-kolkata-complete-guide/"/>
-        <updated>2026-12-01T12:02:32.000Z</updated>
-        <summary type="html"><![CDATA[An online digital marketing course in South Kolkata helps students learn SEO, social media, online ads and analytics from home through guided practice. It suits Class 12 pass students, college learners, graduates, and freshers, with no coding required to get started. In this 2027 guide, 99Eedu Institute explains what to learn, what to ask before […]
-The post Online Digital Marketing Course in South Kolkata – Complete Guide appeared first on 99EEDU.]]></summary>
-        <author>
-            <name>Yeash</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Job-Oriented Animation & VFX Courses in Kolkata]]></title>
-        <id>https://www.moople.in/blog/?p=18548</id>
-        <link href="https://www.moople.in/blog/job-oriented-animation-vfx-courses-in-kolkata/"/>
-        <updated>2026-12-01T09:39:12.000Z</updated>
-        <summary type="html"><![CDATA[If you are searching for an animation and vfx institute in Kolkata, you probably want one clear answer: will this course actually get me a job? That is a fair question. Fees are real money, and three years is a long time to spend on a course that only teaches theory. This guide explains what […]
-The post Job-Oriented Animation & VFX Courses in Kolkata appeared first on Moople-Institute of Animation  Design.]]></summary>
-        <author>
-            <name>Farhat Jabeen</name>
         </author>
     </entry>
 </feed>
